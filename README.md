@@ -21,22 +21,51 @@ Aplikasi Perpustakaan Mini adalah program berbasis terminal sederhana untuk menc
 * **Peminjaman Buku :** Mengubah status buku dari Tersedia menjadi Dipinjam.
 * **Pengembalian Buku :** Mengubah status buku dari Dipinjam kembali menjadi Tersedia.
 
+
+
 ## Mockup
-### Menu Utama
-![](Screenshot-2026-12-02-112232.png)
-### Tambah data buku
-![](Screenshot-2026-12-02-112258.png)
-### Ubah data buku
-![](Screenshot-2026-12-02-112315.png)
-### Hapus data buku
-![](Screenshot-2026-12-02-112332.png)
-### Peminjaman buku
-![](Screenshot-2026-12-02-112603.png)
-### Pengembaliaan buku
-![](Screenshot-2026-12-02-112618.png)
+
+### 1. Logo
+![](Screenshot%202026-12-02%20125739.png)
+
+### 2. login
+![](Screenshot%202026-12-02%20125800.png)
+
+### 3. Menu Utama
+![](Screenshot%202026-12-02%20125828.png)
+
+### 4. Ketika Memilih Menu Ubah Buku
+![](Screenshot%202026-12-02%20125846.png)
+
+### 5. Ketika Memilih Menu Hapus Buku 
+![](Screenshot%202026-12-02%20125855.png)
+
+### 6. Ketika Memilih Menu Tambah Buku
+![](Screenshot%202026-12-02%20125908.png)
+
+### 7.Ketika Memilih Menu Pinjam Buku 
+![](Screenshot%202026-12-02%20125919.png)
+
+### 8.Ketika Memilih Menu Pengembalian Buku 
+![](Screenshot%202026-12-02%20125935.png)
+
+### 9.Ketika Buku Berhasil Diubah
+![](Screenshot%202026-12-02%20125951.png)
+
+### 10.Ketika Buku Berhasil Dihapus
+![](Screenshot%202026-12-02%20130006.png)
+
+### 11.Ketika Buku Berhasil Ditambah
+![](Screenshot%202026-12-02%20130015.png)
+
+### 12.Ketika Buku Berhasil Dikembalikan
+![](Screenshot%202026-12-02%20130036.png)
+
+
 
 ## USE CASE DIAGRAM
-![](use-case.png)
+![](Use-Case-Farhan-Perpustakaan.png)
 
 ## Output
-![](output-py.png)
+![](output-perpustakaan.png)
+
