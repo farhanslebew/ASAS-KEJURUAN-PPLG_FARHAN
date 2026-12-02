@@ -6,9 +6,9 @@ Aplikasi Perpustakaan Mini
 ## Perpustakaan mini
 
 ## Identitas
-* **Nama Lengkap :** Andhika Rasyad Oktaviano
+* **Nama Lengkap :** Muhammad Farhan Ibrahim
 * **Kelas :** 10_PPLG
-* **Absen :** 02
+* **Absen :** 23
 
 ## Deskripsi Aplikasi
 Aplikasi Perpustakaan Mini adalah program berbasis terminal sederhana untuk mencatat data buku dan transaksi peminjaman di perpustakaan. Data buku disimpan menggunakan array (maksimal 15 buku) yang memuat judul, penulis, dan status buku (Tersedia atau Dipinjam).
@@ -58,9 +58,11 @@ Aplikasi Perpustakaan Mini adalah program berbasis terminal sederhana untuk menc
 ### 11.Ketika Buku Berhasil Ditambah
 ![](Screenshot%202026-12-02%20130015.png)
 
-### 12.Ketika Buku Berhasil Dikembalikan
+### 12.Ketika Buku Berhasil Dipinjam
 ![](Screenshot%202026-12-02%20130036.png)
 
+### 13.Ketika Buku Berhasil Dikembalikan
+![](Screenshot%2026-12-02%130046.png)
 
 
 ## USE CASE DIAGRAM
